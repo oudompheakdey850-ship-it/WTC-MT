@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Angkor&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Angkor&family=Battambang:wght@100;300;400;700;900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav_bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(43,42,36);
+}
+
+.nav_img{
+    display: flex;
+    font-family: "Google Sans",sans-serif;
+    font-size: 25px;
+    color: white;
+}
+
+.nav_menulink{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-family: "Google Sans",sans-serif;
+    font-size: 18px;
+}
+
+.nav_menulink a{
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.nav_menulink a:hover{
+    color: darkred;
+}
+
+.p1{
+    text-align: center;
+    font-family: "Battambang",sans-serif;
+    font-size: 40px;
+}
+
+.p2{
+    text-align: center;
+    font-family: "Google Sans",sans-serif;
+    font-size: 22px;
+}
+
+.hero_bar1{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 60px;
+}
+
+.contact_title{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact_title h1{
+    font-family: "Battambang",sans-serif;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.contact_title p{
+    color: #666;
+    font-family: "Google Sans",sans-serif;
+}
+
+.contact_container{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact_info{
+    font-family: "Google Sans",sans-serif;
+    line-height: 2;
+    background: #f7f7f7;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.form_bar{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form_bar label{
+    font-family: "Google Sans",sans-serif;
+}
+
+.form_bar input{
+    width: 100%;
+    height: 45px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: "Google Sans",sans-serif;
+    font-size: 15px;
+}
+
+.form_bar textarea{
+    width: 100%;
+    min-height: 160px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    font-family: "Google Sans",sans-serif;
+    font-size: 15px;
+}
+
+.form_bar button{
+    width: 160px;
+    padding: 12px;
+    font-family: "Google Sans",sans-serif;
+    border: none;
+    border-radius: 6px;
+    background: #8B4513;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.form_bar button:hover{
+    background: #6b3410;
+}
+
+.footer_bar{
+    margin-top: 50px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.social{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.social a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 22px;
+    transition: .3s;
+}
+
+.social a:hover{
+    color: brown;
+}
+
+@media (max-width:992px){
+
+    .hero_bar1{
+        padding: 40px;
+    }
+
+    .contact_container{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .nav_bar{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav_menulink{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    .hero_bar1{
+        padding: 20px;
+    }
+
+    .contact_title h1{
+        font-size: 28px;
+    }
+
+    .contact_title p{
+        font-size: 15px;
+    }
+
+    .form_bar button{
+        width: 100%;
+    }
+
+}
